@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": null,
+  "policy": "Unverified playlist entries are candidates only; stream URLs are intentionally not published or playable.",
+  "officialSources": [
+    {
+      "id": "rtve-teledeporte",
+      "name": "RTVE Play · Teledeporte",
+      "sport": "multisport",
+      "country": "ES",
+      "language": "es",
+      "kind": "official_web",
+      "url": "https://www.rtve.es/play/teledeporte/",
+      "playable": false,
+      "status": "official_link",
+      "rights": "official_platform"
+    }
+  ],
+  "candidates": [],
+  "sources": [],
+  "summary": {
+    "officialSources": 1,
+    "candidates": 0,
+    "pendingReview": 0
+  }
+}
