@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T19:52:42.848176+00:00",
+  "updatedAt": "2027-01-02T06:38:24.297273+00:00",
   "policy": "Unverified playlist entries are candidates only; stream URLs are intentionally not published or playable.",
   "officialSources": [
     {
@@ -155,7 +155,7 @@
       "name": "IPTV-org · Sports",
       "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
       "ok": true,
-      "entries": 462
+      "entries": 461
     },
     {
       "name": "IPTV-org · Spain",
